@@ -1,0 +1,82 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Rename application from UPSC Prep Hub to CivilsCompass",
+  "requirements": [
+    {
+      "id": "REQ-12",
+      "summary": "Update HTML document title from 'UPSC Prep Hub' to 'CivilsCompass'",
+      "acceptanceCriteria": [
+        "The browser tab title displays 'CivilsCompass'",
+        "The HTML title tag contains 'CivilsCompass'"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/index.html",
+          "operation": "modify",
+          "description": "Change the <title> tag content from 'UPSC Prep Hub' to 'CivilsCompass' in the HTML document head"
+        }
+      ]
+    },
+    {
+      "id": "REQ-13",
+      "summary": "Update Navigation component logo and branding from 'UPSC Prep Hub' to 'CivilsCompass'",
+      "acceptanceCriteria": [
+        "The header displays 'CivilsCompass' as the logo text",
+        "Navigation component shows the new brand name"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Navigation.tsx",
+          "operation": "modify",
+          "description": "Replace 'UPSC Prep Hub' text in the logo/branding section with 'CivilsCompass' in the Navigation component header"
+        }
+      ]
+    },
+    {
+      "id": "REQ-14",
+      "summary": "Update Layout component footer branding from 'UPSC Prep Hub' to 'CivilsCompass'",
+      "acceptanceCriteria": [
+        "The footer displays 'CivilsCompass' in the branding section",
+        "Copyright text references 'CivilsCompass'"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Change all footer references from 'UPSC Prep Hub' to 'CivilsCompass' including copyright text and branding sections"
+        }
+      ]
+    },
+    {
+      "id": "REQ-15",
+      "summary": "Update Home page hero section headings from 'UPSC Prep Hub' to 'CivilsCompass'",
+      "acceptanceCriteria": [
+        "The home page hero section shows 'CivilsCompass' as the main heading or brand name",
+        "All references to the old name are replaced with the new name"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/Home.tsx",
+          "operation": "modify",
+          "description": "Replace any occurrences of 'UPSC Prep Hub' with 'CivilsCompass' in hero section headings, subheadings, and descriptive text"
+        }
+      ]
+    },
+    {
+      "id": "REQ-16",
+      "summary": "Update project metadata in project_state.json to reflect new name 'CivilsCompass'",
+      "acceptanceCriteria": [
+        "Project state metadata contains 'CivilsCompass' as the project name",
+        "Project summary reflects the rebrand"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/project_state.json",
+          "operation": "modify",
+          "description": "Update projectName field and any summary or description fields from 'UPSC Prep Hub' to 'CivilsCompass' in the project metadata"
+        }
+      ]
+    }
+  ]
+}

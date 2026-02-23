@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "UPSC aspirants learning platform with daily updates, weekly exams, monthly exams, and subscription system",
+  "architectural_notes": [
+    "Web-based platform for UPSC exam preparation",
+    "Content delivery system for daily updates",
+    "Exam management system for weekly and monthly tests",
+    "User subscription and authentication required"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-implement-a-frontend-daily-updates-feed-that-displays-the-latest-updates-with-infinite-scroll-or-pagination",
+      "title": "Implement a frontend daily updates feed that displays the latest updates with infinite scroll or pagination",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-frontend-exam-listing-page-that-shows-available-weekly-and-monthly-exams-with-filters-and-status-indicators",
+      "title": "Implement a frontend exam listing page that shows available weekly and monthly exams with filters and status indicators",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-an-exam-taking-interface-where-users-can-answer-questions-navigate-between-questions-and-submit-their-responses-within-the-time-limit",
+      "title": "Build an exam-taking interface where users can answer questions, navigate between questions, and submit their responses within the time limit",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-results-page-that-displays-exam-score-correct-incorrect-answers-and-performance-analytics-after-submission",
+      "title": "Implement a results page that displays exam score, correct/incorrect answers, and performance analytics after submission",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-subscription-management-interface-where-users-can-view-their-current-plan-upgrade-downgrade-options-and-subscription-status",
+      "title": "Build a subscription management interface where users can view their current plan, upgrade/downgrade options, and subscription status",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-access-control-logic-that-restricts-premium-content-advanced-exams-and-features-based-on-user-subscription-tier",
+      "title": "Implement access control logic that restricts premium content, advanced exams, and features based on user subscription tier",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-cohesive-visual-design-system-with-warm-scholarly-colors-such-as-deep-orange-amber-or-green-tones-clean-typography-suitable-for-educational-content-and-a-structured-layout-that-emphasizes-readability-and-focus-for-long-study-sessions",
+      "title": "Create a cohesive visual design system with warm, scholarly colors (such as deep orange, amber, or green tones), clean typography suitable for educational content, and a structured layout that emphasizes readability and focus for long study sessions",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-application-title-in-the-html-document-from-upsc-prep-hub-to-civilscompass",
+      "title": "Update the application title in the HTML document from 'UPSC Prep Hub' to 'CivilsCompass'",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-navigation-logo-and-branding-text-from-upsc-prep-hub-to-civilscompass-in-the-navigation-component",
+      "title": "Update the navigation logo and branding text from 'UPSC Prep Hub' to 'CivilsCompass' in the Navigation component",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-footer-branding-text-from-upsc-prep-hub-to-civilscompass-in-the-layout-component",
+      "title": "Update the footer branding text from 'UPSC Prep Hub' to 'CivilsCompass' in the Layout component",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-any-hero-section-or-landing-page-headings-from-upsc-prep-hub-to-civilscompass-in-the-home-page",
+      "title": "Update any hero section or landing page headings from 'UPSC Prep Hub' to 'CivilsCompass' in the Home page",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Daily updates feature for UPSC content",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Weekly exam functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Monthly exam functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Subscription system for users",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Create a backend data model to store daily updates with fields for title, content, publication date, category, and visibility status",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Create a backend data model for exams that includes exam type (weekly or monthly), title, description, duration, total marks, scheduled date, questions array, and published status",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Create a backend system to store exam attempts with user responses, calculate scores, and track completion status",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-12",
+      "summary": "Create a backend subscription system with multiple tier options (free, basic, premium) that controls access to content and exams",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-17",
+      "summary": "Update the project summary and metadata in project_state.json to reflect the new application name 'CivilsCompass'",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "UPSC Aspirants Platform",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        --radius: 0.625rem;
+        --background: 0.98 0.01 45;
+        --foreground: 0.25 0.02 30;
+        --card: 1 0 0;
+        --card-foreground: 0.25 0.02 30;
+        --popover: 1 0 0;
+        --popover-foreground: 0.25 0.02 30;
+        --primary: 0.55 0.15 35;
+        --primary-foreground: 0.98 0.01 45;
+        --secondary: 0.95 0.02 45;
+        --secondary-foreground: 0.35 0.03 30;
+        --muted: 0.96 0.01 45;
+        --muted-foreground: 0.50 0.02 30;
+        --accent: 0.92 0.08 50;
+        --accent-foreground: 0.30 0.03 30;
+        --destructive: 0.55 0.22 25;
+        --destructive-foreground: 0.98 0.01 45;
+        --border: 0.90 0.02 45;
+        --input: 0.90 0.02 45;
+        --ring: 0.55 0.15 35;
+        --chart-1: 0.60 0.18 40;
+        --chart-2: 0.65 0.15 25;
+        --chart-3: 0.70 0.12 60;
+        --chart-4: 0.55 0.20 15;
+        --chart-5: 0.75 0.10 80;
+    }
+
+    .dark {
+        --background: 0.20 0.02 30;
+        --foreground: 0.95 0.01 45;
+        --card: 0.25 0.02 30;
+        --card-foreground: 0.95 0.01 45;
+        --popover: 0.22 0.02 30;
+        --popover-foreground: 0.95 0.01 45;
+        --primary: 0.70 0.12 45;
+        --primary-foreground: 0.20 0.02 30;
+        --secondary: 0.30 0.03 30;
+        --secondary-foreground: 0.95 0.01 45;
+        --muted: 0.28 0.02 30;
+        --muted-foreground: 0.65 0.02 40;
+        --accent: 0.45 0.10 40;
+        --accent-foreground: 0.95 0.01 45;
+        --destructive: 0.50 0.20 25;
+        --destructive-foreground: 0.95 0.01 45;
+        --border: 0.35 0.02 30;
+        --input: 0.35 0.02 30;
+        --ring: 0.60 0.12 45;
+        --chart-1: 0.65 0.15 40;
+        --chart-2: 0.70 0.12 25;
+        --chart-3: 0.75 0.10 60;
+        --chart-4: 0.60 0.18 15;
+        --chart-5: 0.80 0.08 80;
+    }
+
+    * {
+        @apply border-border;
+    }
+    
+    body {
+        @apply bg-background text-foreground;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+        line-height: 1.6;
+    }
+
+    h1, h2, h3, h4, h5, h6 {
+        font-family: 'Georgia', 'Times New Roman', serif;
+        font-weight: 700;
+        line-height: 1.3;
+        letter-spacing: -0.02em;
+    }
+
+    .prose {
+        max-width: 65ch;
+    }
+}
